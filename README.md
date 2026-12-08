@@ -1,3 +1,7 @@
+# SeatSecure
+
+A secure event booking application with seat availability, booking management, and backend APIs.
+
 # SeatSecure — Event discovery & fair-capacity booking
 
 A responsive React + Vite event-booking app connected to a FastAPI + SQLAlchemy API. Includes seeded sample events, authentication, live availability, temporary seat holds, idempotent confirmation, booking cancellation and organiser event publishing.
