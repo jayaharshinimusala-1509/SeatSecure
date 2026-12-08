@@ -5,6 +5,8 @@ backend/.venv/
 backend/seatsecure.db
 backend/seatsecure.db-shm
 backend/seatsecure.db-wal
+backend/test_seatsecure.db
+*.db
 backend/__pycache__/
 backend/app/__pycache__/
 backend/tests/__pycache__/
